@@ -1,0 +1,5 @@
+numpy>=1.24
+opencv-python>=4.8
+dlib>=19.24
+imageio>=2.31
+# tkinter ships with CPython on Windows/macOS; on Debian/Ubuntu install python3-tk

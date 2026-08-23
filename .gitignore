@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Environments ---
+.venv/
+venv/
+env/
+.env
+
+# --- Datasets and cached features ---
+data/
+datasets/
+datset/
+*.pkl
+*.npy
+*.npz
+artifacts/
+splits/
+data_train_autogen.yaml
+
+# --- Media (never commit personal photos or footage) ---
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mkv
+frames/
+videos/
+images/
+inferences/
+
+# --- Heavy models and weights ---
+*.pt
+*.pb
+*.h5
+*.dat
+*.onnx
+*.tflite
+runs/
+runs_smartcam/
+
+# The two small CNN checkpoints are committed on purpose (see fake-vs-real-cnn/README.md)
+!fake-vs-real-cnn/models/*.keras
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

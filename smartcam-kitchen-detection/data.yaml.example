@@ -1,0 +1,28 @@
+# Example Ultralytics dataset descriptor for the merged 7-class kitchen dataset.
+# Copy it next to your images/labels tree and adjust the paths.
+#
+# Expected layout:
+#   datasets/merged/
+#     data.yaml
+#     train/images/*.jpg
+#     train/labels/*.txt
+#     val/images/*.jpg      <- created by the stratified split script
+#     val/labels/*.txt
+
+train: ./train/images
+val: ./val/images
+test: ./val/images
+
+nc: 7
+
+# 0: pan        - frying pans
+# 1: pot        - pots
+# 2: range      - the cooktop itself
+# 3: burner_on  - lit burner / flame (the cooker is active)
+# 4: person     - person in frame
+# 5: knife      - knife
+# 6: burner_off - unlit burner
+#
+# Note: an earlier 'flame' class was merged into 'burner_on', since what matters
+# downstream is the operating state of the cooktop rather than the visual cue.
+names: ['pan', 'pot', 'range', 'burner_on', 'person', 'knife', 'burner_off']
